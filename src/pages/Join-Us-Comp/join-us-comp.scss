@@ -1,0 +1,230 @@
+.thankyou-main-container {
+  width: 100%;
+  height: 100vh;
+  box-sizing: border-box;
+  overflow: hidden;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #000;
+  color: #fff;
+
+  .ty-main-img {
+    position: absolute;
+    height: auto;
+    width: 100%;
+
+  }
+
+  .ty-main-txt-1 {
+    position: absolute;
+    font-size: 4.5vw;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 700;
+    top: 34%;
+    left: 5%;
+    z-index: 1;
+    z-index: 3;
+  }
+
+  .ty-main-txt-2 {
+    position: absolute;
+    font: 3.2vw 'Roboto', sans-serif;
+    top: 44%;
+    left: 5.5%;
+    z-index: 3;
+  }
+
+  .ftpl-logo {
+    position: absolute;
+    height: 10%;
+    width: auto;
+    top: 5%;
+    left: 5%;
+  }
+
+  .ty-bars-img {
+    position: absolute;
+    height: auto;
+    width: 100%;
+    opacity: 0.1;
+    z-index: 1;
+  }
+
+  .ty-anim-wave {
+    position: absolute;
+    height: 50%;
+    width: 150%;
+    opacity: 1;
+    // z-index: 0;
+    transition: 2s ease-out;
+    filter: blur(7px);
+  }
+
+  .ty-anim-box {
+    position: absolute;
+    height: auto;
+    width: 40%;
+    left: -15%;
+    top: 20%;
+    // z-index: 1;
+    filter: blur(3px);
+    rotate: -45deg;
+    transition: 1.5s ease-out;
+  }
+
+  .ty-boxes {
+    position: absolute;
+    height: auto;
+    width: 40%;
+    left: -10%;
+    top: 18%;
+    z-index: 2;
+    rotate: -45deg;
+    transition: 1.5s ease-out;
+  }
+
+  .ty-left-div {
+    position: absolute;
+    height: 37%;
+    width: 40%;
+    left: -30%;
+    bottom: 6%;
+    z-index: 2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    // border: 2px solid white;
+    transition: 1.5s ease-out;
+    // overflow:auto;
+
+    .ty-detail {
+      position: absolute;
+      height: 100%;
+      width: 100%;
+      left: 0%;
+      top: 2%;
+      display: flex;
+      justify-content: center;
+      align-items: left;
+      object-fit: contain;
+    }
+
+    .ty-left-div-txt-1 {
+      position: absolute;
+      font-size: 2.2vw;
+      font-weight: 700;
+      padding: 1.5% 0% 0 0%;
+      // font-family: 'Roboto', sans-serif;
+      top: 10%;
+    }
+
+    .ty-left-logo-div-1 {
+      position: absolute;
+      height: 20%;
+      width: 80%;
+      background-color: white;
+      border-radius: 0.5vw;
+      top: 35%;
+      cursor: pointer;
+      overflow: hidden;
+      display: flex;
+      justify-content: space-between;
+      padding: 0 2% 0 2%;
+      align-items: center;
+
+      .ty-left-calendly-txt {
+        // position: absolute;
+        font-size: 1.5vw;
+        // font-family: 'Roboto', sans-serif;
+        // top: 25%;
+        // left: 3%;
+        padding: 1.5% 0% 0 0%;
+        text-transform: uppercase;
+        color: #0071E3;
+
+      }
+
+      .ty-calendly {
+        // position: absolute;
+        height: auto;
+        width: 38%;
+        // right: 0;
+        // top: -60%;
+      }
+    }
+
+    .ty-left-logo-div-2 {
+      position: absolute;
+      height: 20%;
+      width: 80%;
+      background-color: white;
+      border-radius: 0.5vw;
+      top: 63%;
+      cursor: pointer;
+      overflow: hidden;
+      display: flex;
+      justify-content: space-between;
+      padding: 0 2% 0 2%;
+      align-items: center;
+      // gap: 13%;
+
+      .ty-left-gforms-txt {
+        // position: absolute;
+        // font: 1.5vw 'Roboto', sans-serif;
+        font-size: 1.5vw;
+        padding: 1.5% 0% 0 0%;
+        // top: 25%;
+        // left: 3%;
+        text-transform: uppercase;
+        color: #7046BC;
+      }
+
+      .ty-gforms {
+        // position: absolute;
+        height: auto;
+        width: 40%;
+        // right: -4%;
+        // top: -38%;
+
+      }
+    }
+  }
+
+  .ty-right-div {
+    position: absolute;
+    height: 80%;
+    width: 27%;
+    right: 14%;
+    transform: translateY(100%);
+    bottom: 0;
+    // border: 2px solid red;
+    // background-color: red;
+    transition: 1.5s ease-in-out;
+    z-index: 2;
+    display: flex;
+
+    .ty-mobile-img {
+      position: absolute;
+      height: auto;
+      width: 100%;
+      // transition: 1.5s ease-in-out;
+    }
+
+    .second-img {
+      transition: 0.8s ease-in-out;
+
+    }
+  }
+
+  .ty-shake {
+    position: absolute;
+    height: auto;
+    width: 25%;
+    left: 3%;
+    top: 35%;
+    z-index: 2;
+  }
+
+}

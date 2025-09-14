@@ -1,0 +1,419 @@
+.bot-comp-main-container {
+  width: 100%;
+  height: 100vh;
+  position: relative;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  background-color: #000;
+  color: #fff;
+
+  background-image: url("../../img/bot/bg-lines.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+
+  .botLogo {
+    position: absolute;
+    top: 5%;
+    left: 5%;
+    width: 6.5vw;
+    height: 4vw;
+
+    img {
+      width: 100%;
+    }
+  }
+
+  .centerImg {
+    width: 100%;
+    position: absolute;
+    z-index: 0;
+  }
+
+  .botWrapper {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 5vw;
+    margin-top: 3vw;
+
+    .textWrapper {
+      width: 100%;
+      height: 20%;
+      text-align: center;
+      overflow: hidden;
+      position: relative;
+
+      h2 {
+        font-family: "Arya", sans-serif;
+        font-size: 2.5vw;
+        line-height: 2.5vw;
+        font-weight: 500;
+        letter-spacing: 0.1vw;
+        transition: 0.7s ease;
+      }
+
+      .botTextWrapper {
+        display: flex;
+        justify-content: center;
+        gap: 1vw;
+
+        text-align: center;
+
+        span {
+          font-family: "Arya", sans-serif;
+          letter-spacing: 0.1vw;
+          color: #0380ff;
+          //   transform: scale(10);
+          transition: 0.8s ease-out;
+          transition: 0.7s ease;
+        }
+
+        p {
+          font-family: "Arya", sans-serif;
+          transition: 0.7s ease;
+        }
+      }
+    }
+
+    .cardWrapper {
+      width: 100%;
+      height: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: space-evenly;
+      position: relative;
+
+      .botCard {
+        width: 22%;
+        height: 100%;
+        // border: 1px solid yellow;
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding-left: 2vw;
+
+        .botAnimText {
+          position: absolute;
+          z-index: 0;
+          top: -5%;
+          line-height: 1;
+          letter-spacing: -1px;
+          font-size: 4vw;
+          font-weight: 500;
+          transition: all 0.8s cubic-bezier(0.47, 1.64, 0.41, 0.8);
+          font-family: "Arya", sans-serif;
+
+          &::after {
+            content: "";
+            position: absolute;
+            width: 100%;
+            height: 2px;
+            z-index: 0;
+            background: linear-gradient(90deg,
+                rgba(0, 0, 0, 0.9052871148459384) 8%,
+                rgba(166, 215, 255, 0.9557072829131653) 100%);
+            bottom: 0;
+            left: 0;
+            transition: 1s ease-out 2s;
+          }
+
+          span {
+            color: #0380ff;
+          }
+        }
+
+        .botCardImg {
+          position: absolute;
+          width: 100%;
+          z-index: 0;
+        }
+
+        .botCardText {
+          width: 100%;
+          height: 100%;
+          position: relative;
+
+          h4 {
+            color: white;
+            font-family: "Acumin Pro";
+            font-size: 1.8vw;
+            padding-bottom: 0.5vw;
+            text-transform: uppercase;
+
+          }
+
+          p {
+            padding-bottom: 0.5vw;
+            font-size: 0.9vw;
+            font-weight: 200;
+            font-family: Arya;
+            line-height: 1.2vw;
+            font-family: "Acumin Pro";
+
+            b {
+              font-size: 1vw;
+              font-weight: 600;
+              font-family: "Acumin Pro";
+            }
+          }
+
+          .cardInnerImg {
+            width: 100%;
+            margin-left: 1vw;
+          }
+
+          .operateCard {
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+
+            img {
+              position: absolute;
+              right: -5%;
+              bottom: -2%;
+              width: 95%;
+            }
+
+            .functional {
+              width: 85%;
+              height: 50%;
+              display: flex;
+              justify-content: center;
+              align-items: center;
+              position: absolute;
+              right: -4.5%;
+              gap: 2vw;
+              border-radius: 1vw;
+              bottom: -3%;
+              background: linear-gradient(155deg,
+                  rgba(9, 28, 66, 1) 39%,
+                  rgba(6, 46, 119, 1) 100%);
+
+              .dotDiv {
+                width: 5vw;
+                margin-left: 0.5vw;
+                height: 3vw;
+                border-radius: 999px;
+                background: linear-gradient(180deg, #07255d 0%, #0040ba 100%);
+                border: 4px solid #65859f;
+                position: relative;
+                display: flex;
+                align-items: center;
+
+                .dot {
+                  width: 1.5vw;
+                  height: 1.5vw;
+                  // transform: translateX(170%);
+                  transition: 0.7s ease;
+                  background-color: white;
+                  border-radius: 100%;
+                  position: absolute;
+                  left: 10%;
+                }
+              }
+
+              .txtDiv {
+                width: 50%;
+                height: 100%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                position: relative;
+
+                .txtOne {
+                  position: absolute;
+                  text-align: center;
+                  font-family: "Arya", sans-serif;
+                  font-size: 1.7vw;
+                  line-height: 2.8vw;
+                  opacity: 0.8;
+                  transition: 1s ease;
+                }
+
+                .txtTwo {
+                  font-size: 0.8vw;
+                  position: absolute;
+                  opacity: 0.8;
+                  transition: 1s ease;
+                  text-align: center;
+                  // transform: scale(1.4);
+                  font-family: "Arya", sans-serif;
+                }
+              }
+            }
+          }
+
+          .transferInner {
+            width: 95%;
+            height: 60%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: absolute;
+            right: -4.5%;
+            gap: 2vw;
+            border-radius: 1vw;
+            bottom: -6%;
+            z-index: 5;
+
+            .rupeetxt {
+              width: 100%;
+              height: 100%;
+              position: relative;
+
+              .rupeeRect {
+                width: 70%;
+                height: 70%;
+                left: -1.5vw;
+                top: -3.2vw;
+                position: absolute;
+              }
+
+              .rupeeInfo {
+                display: flex;
+                width: 45%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                height: 42%;
+                margin-left: 1vw;
+
+                border-radius: 1vw;
+
+                // p {
+                //   font-size: 2vw;
+                //   line-height: 1;
+                //   margin-left: -2vw;
+                //   font-weight: 500;
+                //   transform: rotate(-90deg);
+                //   letter-spacing: 2px;
+                // }
+                .rupees-vector1,
+                .rupees-vector2 {
+                  width: 15%;
+                  position: absolute;
+                  margin-top: -1.5vw;
+                  margin-right: -3.5vw;
+                }
+
+                .rupees-vector1 {
+                  mix-blend-mode: overlay;
+                }
+
+                .rupees-vector2 {
+                  transition: 2.4s cubic-bezier(.33, 1.06, .45, .99);
+                  clip: rect(4vw, 5vw, 5vw, 0px);
+                }
+              }
+            }
+          }
+
+          .automatetxt {
+            width: 60%;
+            height: 60%;
+            position: absolute;
+            display: flex;
+            right: -1vw;
+            align-items: center;
+            justify-content: center;
+
+            .automateRect {
+              position: absolute;
+
+              width: 100%;
+              z-index: 1;
+            }
+
+            .automateInfo {
+              width: 100%;
+              height: 100%;
+              position: relative;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+
+              .automate-vector1,
+              .automate-vector2 {
+                position: absolute;
+                z-index: 2;
+                width: 40%;
+                margin-left: -1.5vw;
+                margin-top: 1.5vw;
+              }
+
+              .automate-vector1 {
+                mix-blend-mode: overlay;
+              }
+
+              .automate-vector2 {
+                transition: 2.4s cubic-bezier(.33, 1.06, .45, .99);
+                clip: rect(4vw, 5vw, 5vw, 0px);
+              }
+            }
+          }
+
+          .timeInner {
+            width: 50%;
+            height: 30%;
+            position: absolute;
+            bottom: -2%;
+            margin-left: 1.5vw;
+            // border: 1px solid red;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            .timeRect {
+              width: 100%;
+              position: absolute;
+            }
+
+            .timeInfo {
+              // position: absolute;
+              z-index: 2;
+              width: 60%;
+              height: 80%;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+
+              .clock-vector1,
+              .clock-vector2 {
+                position: absolute;
+                width: 45%;
+                margin-left: 1.5vw;
+                margin-top: -1vw;
+              }
+
+              .clock-vector1 {
+                mix-blend-mode: overlay;
+              }
+
+              .clock-vector2 {
+                transition: 2.4s cubic-bezier(.33, 1.06, .45, .99);
+                clip: rect(0vw, 5vw, 0vw, 0px);
+              }
+
+              .timeLayer {
+                margin-left: 1.8vw;
+                margin-top: -1vw;
+                width: 40%;
+                height: 60%;
+                position: absolute;
+                //  background-color: rgba(128, 128, 128, 0.393);
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

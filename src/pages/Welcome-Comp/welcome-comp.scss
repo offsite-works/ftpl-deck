@@ -1,0 +1,247 @@
+.welcome-comp-main-container {
+    width: 100%;
+    // height: 850px;
+    height: 100vh;
+    // border: 1px solid black;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    background-color: #000;
+    color: #fff;
+    // cursor: none;
+
+    .logo-img {
+        position: absolute;
+        width: 7vw;
+        object-fit: contain;
+        left: 5%;
+        top: 6%;
+    }
+
+    .bg-mask-img-container {
+        position: absolute;
+        z-index: 0;
+        width: 100%;
+        height: 100%;
+        mask-repeat: no-repeat;
+        mask-size: 30vw;
+        background-color: #00000023;
+        display: flex;
+
+        .bg-mask-img {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+            // opacity: 0.1;
+
+        }
+
+        .circle-ball-img {
+            position: absolute;
+            width: 30vw;
+            z-index: 1;
+            // opacity: 0.7;
+            object-position: center;
+            filter: blur(20px);
+            mix-blend-mode: overlay;
+
+        }
+    }
+
+
+    .left-section {
+        position: relative;
+        z-index: 1;
+        width: 50%;
+        height: 100%;
+        // border: 1px solid #fff;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        .content-section {
+            // line-height: 0.9;
+            position: relative;
+            display: flex;
+            margin-top: -20%;
+
+            .text-content-one,
+            .text-content-two {
+                width: 100%;
+                display: flex;
+                width: 40vw;
+                // border: 1px solid #fff;
+
+                .para-one {
+                    // font-family: PP-Editorial-New-Font;
+                    font-size: clamp(0.4rem, 2.5vw, 2.5rem);
+                    color: #fff;
+                    font-weight: 600;
+                    position: absolute;
+
+                    // clip: rect(0px,60px,200px,0px);
+                    // .span1 {
+                    //     // font-family: PP-Editorial-New-Font;
+                    //     // backdrop-filter: blur(10px);
+                    // }
+                }
+
+                .para-two {
+                    position: absolute;
+                    // font-family: PP-Editorial-New-Font;
+                    font-size: clamp(0.4rem, 2.5vw, 2.5rem);
+                    color: #fff;
+                    font-weight: 500;
+                    // font-style: italic;
+                    margin-top: 3.5vw;
+
+                    .span1 {
+                        // font-family: PP-Editorial-New-Font;
+                        font-weight: 600;
+                        font-style: normal;
+
+                    }
+                }
+
+                .para-three {
+                    font-size: clamp(0.4rem, 2.2vw, 2.2rem);
+                    color: #fff;
+                    font-weight: 600;
+                    // font-family: Acumin Pro;
+                    position: absolute;
+                    margin-top: 7vw;
+
+                    .span1 {
+                        // font-family: PP-Editorial-New-Font;
+                        // font-style: italic;
+                        font-weight: 500;
+
+                    }
+
+                    .fcolor-span {
+                        color: #A6D7FF;
+                        // font-family: Acumin Pro;
+
+                    }
+                }
+            }
+
+            .text-content-one {
+                position: relative;
+                opacity: 0.1;
+                // display: none;
+
+            }
+
+            .text-content-two {
+                position: absolute;
+                // display: none;
+
+                .para-one,
+                .para-two,
+                .para-three {
+                    transition: 1.4s;
+                    clip: rect(0px, 0vw, 4vw, 0px);
+
+                }
+
+            }
+        }
+    }
+
+    .right-section {
+        position: relative;
+        z-index: 1;
+        width: 50%;
+        height: 100%;
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+
+        .card-container {
+            width: 90%;
+            height: 60%;
+            background-color: #0A0A0A;
+            border-radius: 0.8vw;
+            box-shadow: 0px 0px 20px #FF3B00;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            // overflow: hidden;
+
+            .automate-text-img {
+                position: absolute;
+                z-index: 2;
+                width: 10vw;
+                top: -5vw;
+                right: 10%;
+            }
+
+            .bg-frame {
+                position: absolute;
+                width: 100%;
+                height: 100%;
+                object-fit: contain;
+                z-index: 0;
+                filter: blur(2px);
+                border-radius: 0.8vw;
+                transition: 1.5s ease-in-out;
+
+            }
+
+            .left-side {
+                position: relative;
+                width: 50%;
+                height: 100%;
+                z-index: 1;
+                // border: 1px solid #fff;
+                overflow: hidden;
+                object-position: center;
+                display: flex;
+                justify-content: flex-start;
+                align-items: center;
+                border-radius: 0.8vw 0 0 0.8vw;
+                // box-shadow: 0px 0px 20px #1F65BC;
+                transition: 1.5s ease-in-out;
+                // transform: scale(1.1);
+                // opacity: 0;
+                background-color: #0A0A0A;
+                // border: 1px solid #fff;
+
+                .frame-img {
+                    min-width: 200%;
+                    height: 100%;
+                    object-fit: contain;
+                    object-position: center;
+                }
+            }
+
+            .right-side {
+                position: relative;
+                width: 50%;
+                height: 100%;
+                z-index: 1;
+                overflow: hidden;
+                display: flex;
+                justify-content: flex-end;
+                align-items: center;
+                border-radius: 0 0.8vw 0.8vw 0;
+                // box-shadow: 0px 0px 20px #1F65BC;
+                transition: 1.5s ease-in-out;
+                // transform: scale(1.1);
+                background-color: #0A0A0A;
+
+                .frame-img {
+                    min-width: 200%;
+                    height: 100%;
+                    object-fit: contain;
+                    object-position: center;
+                }
+            }
+        }
+    }
+}

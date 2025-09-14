@@ -1,0 +1,132 @@
+.team-card-main-container {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 0.8vw;
+    overflow: hidden;
+    // background: linear-gradient(120deg,
+    //         #CD9C33 0%,
+    //         #FDDC75 30%,
+    //         #DFB048 100%,
+    //         #E9B22B 0%,
+    //     );
+    background: linear-gradient(180deg, #0165a1 60%, #042437 75%);
+
+
+    .team-member-name-div {
+        position: absolute;
+        left: 0;
+        min-width: 6vw;
+        height: 100%;
+        z-index: 0;
+        // background-color: #000;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        .name-text {
+            position: absolute;
+            width: 55vh;
+            font-size: clamp(0.4rem, 3vw, 3rem);
+            font-weight: 600;
+            transform: rotate(-90deg);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: 0.5s ease-in-out;
+
+
+            .name-one {
+                position: absolute;
+                color: #fff;
+                transition: 1.5s ease-in-out 0.8s;
+                clip: rect(0vw, 55vh, 6vw, 55vw);
+
+            }
+
+            .name-two {
+                position: absolute;
+                color: #ffffff4f;
+
+            }
+        }
+
+    }
+
+    .right-content-div {
+        position: absolute;
+        left: 6vw;
+        min-width: 44vw;
+        height: 100%;
+        transform: translate(44vw);
+        // transition: 0s ease-in-out 1.5s;
+        // border: 1px solid #fff;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        .profile-img-div {
+            position: relative;
+            width: 50%;
+            height: 100%;
+            // border: 1px solid #fff;
+            // background-color: rgb(127, 127, 238);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            .rectangle-div {
+                position: relative;
+                width: 18vw;
+                height: 18vw;
+                margin-top: 15%;
+                border-radius: 1.6vw;
+                // background: linear-gradient(140deg, #363636, 50%, #d9d9d900);
+                background: linear-gradient(140deg, #c79a08, 50%, #d9d9d900);
+
+                display: flex;
+                justify-content: flex-end;
+                align-items: flex-end;
+
+                .profile-picture {
+                    position: absolute;
+                    width: 70%;
+                    right: -15%;
+                    object-fit: contain;
+                }
+
+            }
+        }
+
+        .details-div {
+            position: relative;
+            width: 50%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            // align-items: center;
+            gap: 4%;
+            padding: 3.5% 5% 0% 2%;
+
+            .heading-text {
+                font-size: clamp(0.4rem, 3.6vw, 3.6rem);
+                font-weight: 600;
+                color: #fff;
+                border-bottom: 0.1vw solid #fff;
+
+            }
+
+            .content-text {
+                font-size: clamp(0.2rem, 1.2vw, 1.2rem);
+                color: #fff;
+                // padding: 0 5.5%;
+
+            }
+
+        }
+
+    }
+}
